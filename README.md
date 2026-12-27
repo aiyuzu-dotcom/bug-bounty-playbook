@@ -41,8 +41,11 @@ Work 3 to 5 targets with positive signals: recent fixes, active releases, respon
 - Severity ask tied to the published band, accept downgrade gracefully
 - Payout and identity questions at the end, no wallet address in the first mail
 
-## 6. After sending
+## 6. Adversarial second opinion
+Before sending a candidate, or whenever duplicate, not-noticed, or impact risk is unclear, use a second-opinion adversarial reviewer such as Grok on your own initiative. Do not wait for the user to remind you. Ask it to attack the finding: closest duplicate, rejection grounds, impact proof gaps, and chain breaks. Never send it personal data, raw reports, wallet addresses, or secrets; describe the mechanism in sanitized form. Record its attacks and answer each with evidence, not opinion. Close the reviewer tab after checking the result if it is no longer needed.
+
+## 7. After sending
 Track recipient, subject, and date. Never resend. A landed fix is not acceptance, and acceptance is not payout. Wait for the team, reply to technical questions, and let payout and disclosure decisions stay deliberate.
 
-## 7. Safety
+## 8. Safety
 Never share private keys or seed phrases. Never test other customers' data. Stop at the first account block. Verify the recipient domain before every send.
