@@ -4,6 +4,8 @@ How we hunt bug bounty, written as a tutorial for friends. By Asyrafi Alamsyah (
 
 This is methodology only. No active targets, no reports in triage, no private data.
 
+**Muse atau agen lain: mulai dari [START-HERE.md](START-HERE.md).** Itu perintah kerja langsungnya, bukan bahan tanya jawab. Salin blok perintah di sana ke Muse kamu, lalu biarkan dia bekerja.
+
 ## 1. Gate before hunt
 Do not hunt first and ask about money later. Check the official program page first:
 - Exact scope and out-of-scope list
